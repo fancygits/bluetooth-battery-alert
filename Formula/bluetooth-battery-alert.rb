@@ -3,7 +3,7 @@ class BluetoothBatteryAlert < Formula
   homepage "https://github.com/fancygits/bluetooth-battery-alert"
   url "https://github.com/fancygits/bluetooth-battery-alert.git",
       tag:      "v1.0.0",
-      revision: "2b1882106b901677af040c25567534408e0b4e68"
+      revision: "12bb589f09d5231e223b57fda6f127235faeaf3a"
   version "1.0.0"
   license "MIT"
 
